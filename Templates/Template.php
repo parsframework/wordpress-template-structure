@@ -1,8 +1,8 @@
 <?php
-namespace ParsFramework\Templates;
-use ParsFramework\Libraries as L;
-use ParsFramework\Templates as T;
-require_once dirname(__FILE__,2).'/parsframework.php';
+namespace PFT\Templates;
+use PFT\Libraries as L;
+use PFT\Templates as T;
+require_once dirname(__FILE__,2).'/pft.php';
 
 
 
@@ -13,7 +13,7 @@ require_once dirname(__FILE__,2).'/parsframework.php';
 
 
 if(!class_exists('Template')){
-class Template extends \ParsFramework\ParsFramework{
+class Template extends \PFT\PFT{
 
 
 

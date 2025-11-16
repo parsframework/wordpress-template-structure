@@ -1,7 +1,7 @@
 <?php
-namespace ParsFramework;
-use ParsFramework\Libraries as L;
-use ParsFramework\Templates as T;
+namespace PFT;
+use PFT\Libraries as L;
+use PFT\Templates as T;
 
 
 
@@ -12,8 +12,8 @@ use ParsFramework\Templates as T;
 
 
 
-if(!class_exists('ParsFramework')){
-class ParsFramework{
+if(!class_exists('PFT')){
+class PFT{
 
 protected static $post=[];
 protected static $get=[];

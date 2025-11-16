@@ -1,6 +1,6 @@
 <?php
-namespace ParsFramework\Models;
-use ParsFramework\Libraries as L;
+namespace PFT\Models;
+use PFT\Libraries as L;
 
 
 

@@ -3,7 +3,7 @@ namespace PFT;
 use PFT\Libraries as L;
 use PFT\Templates as T;
 if(!defined('ABSPATH')) exit;
-require_once 'parsframework.php';
+require_once 'pft.php';
 
 
 

@@ -1,6 +1,6 @@
 <?php
-namespace ParsFramework\Models\Home;
-use ParsFramework\Libraries as L;
+namespace PFT\Models\Home;
+use PFT\Libraries as L;
 
 
 
@@ -10,7 +10,7 @@ use ParsFramework\Libraries as L;
 
 
 if(!class_exists('Home')){
-class Home extends \ParsFramework\Models\Model{
+class Home extends \PFT\Models\Model{
 
 
 
